@@ -1,0 +1,29 @@
+{
+  "name": "blog-backend",
+  "version": "1.0.0",
+  "description": "api pour mon blog didicode",
+  "homepage": "https://github.com/RusselTano/Blog_api#readme",
+  "bugs": {
+    "url": "https://github.com/RusselTano/Blog_api/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/RusselTano/Blog_api.git"
+  },
+  "license": "ISC",
+  "author": "didicode",
+  "type": "module",
+  "main": "main.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node main.js",
+    "dev": "nodemon main.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "mongoose": "^8.12.1",
+    "nodemon": "^3.1.9"
+  }
+}
